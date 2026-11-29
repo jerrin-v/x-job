@@ -11,9 +11,9 @@ The last 3 updates pushed here, newest first.
 <!-- latest-updates:start -->
 | Updated | Change | Version | Commit |
 | --- | --- | --- | --- |
+| Sun 29 Nov 2026, 10:05:20 PM UAE<br><sub>Sun 29 Nov 2026, 6:05:20 PM UTC</sub> | Fixed phone card taps hiding roles, bottom sheets on phones, even button sizes, Calculator tab without counts | v1.0.116 | [`c5b1c9d`](https://github.com/jerrin-v/x-job/commit/c5b1c9d8a3075135435085333d0619984b12bb78) |
 | Sun 29 Nov 2026, 2:45:24 PM UAE<br><sub>Sun 29 Nov 2026, 10:45:24 AM UTC</sub> | Phone tab bar with all six lists, Settings menu with icons, phone content back, white outlined filter fields, Barlow up to SemiBold, footer pinned | v1.0.110 | [`886b7db`](https://github.com/jerrin-v/x-job/commit/886b7db4c1792bdbdd7503bca25b791f58ebe18e) |
 | Sun 29 Nov 2026, 10:58:21 AM UAE<br><sub>Sun 29 Nov 2026, 6:58:21 AM UTC</sub> | phone layout: bottom tab bar, slim header, compact role cards, filter and details sheets, Settings as a list, salary table fix | v1.0.98 | [`228eccc`](https://github.com/jerrin-v/x-job/commit/228ecccefe5459f0d6ed2421022a7d22a0635576) |
-| Sun 29 Nov 2026, 10:03:47 AM UAE<br><sub>Sun 29 Nov 2026, 6:03:47 AM UTC</sub> | Salary page (in-hand and take-home calculator, 28 countries, PDF in Barlow), Delete roles in Settings, narrower warning pop-ups | v1.0.97 | [`b9e5e8c`](https://github.com/jerrin-v/x-job/commit/b9e5e8c1eede26f4d01de6b4c8a8555f4be34c0a) |
 <!-- latest-updates:end -->
 
 Restore point: **v1.0.44** is kept as it was on the branch `restore-v1.0.44`.
