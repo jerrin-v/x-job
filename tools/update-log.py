@@ -25,10 +25,17 @@ ref = sys.argv[1] if len(sys.argv) > 1 else 'HEAD'
 git = lambda *a: subprocess.check_output(['git', '-C', root, *a], text=True, stderr=subprocess.DEVNULL).strip()
 
 
+def renumber(v):  # 29 Nov 2026: the last place runs 0-99, so v1.0.100-v1.0.116 are shown as v1.1.0-v1.1.16
+    m = re.fullmatch(r'v(\d+)\.(\d+)\.(\d+)', v)
+    if not m: return v
+    a, b, c = map(int, m.groups())
+    return f'v{a}.{b + c // 100}.{c % 100}'
+
+
 def version_at(sha):  # the backup's BUILD.txt ("app: X-Jobs v1.0.1 · packed ...")
     try:
         m = re.search(r'X-Jobs (v\d+(?:\.\d+)+)', git('show', f'{sha}:backup/BUILD.txt'))
-        if m: return m.group(1)
+        if m: return renumber(m.group(1))
     except subprocess.CalledProcessError: pass
     return ''
 
