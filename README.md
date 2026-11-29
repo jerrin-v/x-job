@@ -11,9 +11,9 @@ The last 3 updates pushed here, newest first.
 <!-- latest-updates:start -->
 | Updated | Change | Version | Commit |
 | --- | --- | --- | --- |
+| Sun 29 Nov 2026, 11:17:37 PM UAE<br><sub>Sun 29 Nov 2026, 7:17:37 PM UTC</sub> | Detailed notes moved into the sealed backup, public notes kept short | v1.1.20 | [`d87c7fe`](https://github.com/jerrin-v/x-job/commit/d87c7fe95a5fa92d82bf2ecf8bba220eb9dc74be) |
 | Sun 29 Nov 2026, 11:08:52 PM UAE<br><sub>Sun 29 Nov 2026, 7:08:52 PM UTC</sub> | Phone sync button 36px inside a 44px pill like the web, phone tab bar spread over the full width | v1.1.19 | [`c833af3`](https://github.com/jerrin-v/x-job/commit/c833af3eac4637c800889089cb4ddea47265a353) |
 | Sun 29 Nov 2026, 10:41:00 PM UAE<br><sub>Sun 29 Nov 2026, 6:41:00 PM UTC</sub> | Phone bottom sheets use the main screens' 14px side padding and 40px space under the last item | v1.1.17 | [`1c13e8b`](https://github.com/jerrin-v/x-job/commit/1c13e8ba00d9785703863f796f91ad70d8e4c8fb) |
-| Sun 29 Nov 2026, 10:23:55 PM UAE<br><sub>Sun 29 Nov 2026, 6:23:55 PM UTC</sub> | Version numbers renumbered: after 1.0.99 comes 1.1.0 (1.0.100-1.0.116 are now 1.1.0-1.1.16) | v1.1.16 | [`5fe3463`](https://github.com/jerrin-v/x-job/commit/5fe3463019d94858b2c4262131d8f0eccdbc4d50) |
 <!-- latest-updates:end -->
 
 Restore point: **v1.0.44** is kept as it was on the branch `restore-v1.0.44`.
