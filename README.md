@@ -11,9 +11,9 @@ The last 3 updates pushed here, newest first.
 <!-- latest-updates:start -->
 | Updated | Change | Version | Commit |
 | --- | --- | --- | --- |
+| Sun 29 Nov 2026, 10:58:21 AM UAE<br><sub>Sun 29 Nov 2026, 6:58:21 AM UTC</sub> | phone layout: bottom tab bar, slim header, compact role cards, filter and details sheets, Settings as a list, salary table fix | v1.0.98 | [`228eccc`](https://github.com/jerrin-v/x-job/commit/228ecccefe5459f0d6ed2421022a7d22a0635576) |
 | Sun 29 Nov 2026, 10:03:47 AM UAE<br><sub>Sun 29 Nov 2026, 6:03:47 AM UTC</sub> | Salary page (in-hand and take-home calculator, 28 countries, PDF in Barlow), Delete roles in Settings, narrower warning pop-ups | v1.0.97 | [`b9e5e8c`](https://github.com/jerrin-v/x-job/commit/b9e5e8c1eede26f4d01de6b4c8a8555f4be34c0a) |
 | Sat 28 Nov 2026, 5:46:21 PM UAE<br><sub>Sat 28 Nov 2026, 1:46:21 PM UTC</sub> | Footer pinned to the bottom on tall screens, no sideways jump between pages | v1.0.93 | [`5bc540a`](https://github.com/jerrin-v/x-job/commit/5bc540a119d9b7bd1a1e9684c90630055a242481) |
-| Sat 28 Nov 2026, 5:34:41 PM UAE<br><sub>Sat 28 Nov 2026, 1:34:41 PM UTC</sub> | Sync counters with 14px Medium labels and 28px SemiBold numbers, aligned boxes | v1.0.92 | [`dc2b392`](https://github.com/jerrin-v/x-job/commit/dc2b3921bf6413013652f5d03bc193ceda9320b9) |
 <!-- latest-updates:end -->
 
 Restore point: **v1.0.44** is kept as it was on the branch `restore-v1.0.44`.
