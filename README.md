@@ -11,9 +11,9 @@ The last 3 updates pushed here, newest first.
 <!-- latest-updates:start -->
 | Updated | Change | Version | Commit |
 | --- | --- | --- | --- |
+| Sun 29 Nov 2026, 10:41:00 PM UAE<br><sub>Sun 29 Nov 2026, 6:41:00 PM UTC</sub> | Phone bottom sheets use the main screens' 14px side padding and 40px space under the last item | v1.1.17 | [`1c13e8b`](https://github.com/jerrin-v/x-job/commit/1c13e8ba00d9785703863f796f91ad70d8e4c8fb) |
 | Sun 29 Nov 2026, 10:23:55 PM UAE<br><sub>Sun 29 Nov 2026, 6:23:55 PM UTC</sub> | Version numbers renumbered: after 1.0.99 comes 1.1.0 (1.0.100-1.0.116 are now 1.1.0-1.1.16) | v1.1.16 | [`5fe3463`](https://github.com/jerrin-v/x-job/commit/5fe3463019d94858b2c4262131d8f0eccdbc4d50) |
 | Sun 29 Nov 2026, 10:05:20 PM UAE<br><sub>Sun 29 Nov 2026, 6:05:20 PM UTC</sub> | Fixed phone card taps hiding roles, bottom sheets on phones, even button sizes, Calculator tab without counts | v1.1.16 | [`c5b1c9d`](https://github.com/jerrin-v/x-job/commit/c5b1c9d8a3075135435085333d0619984b12bb78) |
-| Sun 29 Nov 2026, 2:45:24 PM UAE<br><sub>Sun 29 Nov 2026, 10:45:24 AM UTC</sub> | Phone tab bar with all six lists, Settings menu with icons, phone content back, white outlined filter fields, Barlow up to SemiBold, footer pinned | v1.1.10 | [`886b7db`](https://github.com/jerrin-v/x-job/commit/886b7db4c1792bdbdd7503bca25b791f58ebe18e) |
 <!-- latest-updates:end -->
 
 Restore point: **v1.0.44** is kept as it was on the branch `restore-v1.0.44`.
