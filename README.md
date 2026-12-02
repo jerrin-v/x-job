@@ -11,9 +11,9 @@ The last 3 updates pushed here, newest first.
 <!-- latest-updates:start -->
 | Updated | Change | Version | Commit |
 | --- | --- | --- | --- |
+| Wed 02 Dec 2026, 12:47:37 PM UAE<br><sub>Wed 02 Dec 2026, 8:47:37 AM UTC</sub> | Phone sign-in as a bottom sheet, version beside the logo | v1.1.21 | [`6127ea8`](https://github.com/jerrin-v/x-job/commit/6127ea8ab73670028566df36dc6c65c249aacc4d) |
 | Sun 29 Nov 2026, 11:17:37 PM UAE<br><sub>Sun 29 Nov 2026, 7:17:37 PM UTC</sub> | Detailed notes moved into the sealed backup, public notes kept short | v1.1.20 | [`d87c7fe`](https://github.com/jerrin-v/x-job/commit/d87c7fe95a5fa92d82bf2ecf8bba220eb9dc74be) |
 | Sun 29 Nov 2026, 11:08:52 PM UAE<br><sub>Sun 29 Nov 2026, 7:08:52 PM UTC</sub> | Phone sync button 36px inside a 44px pill like the web, phone tab bar spread over the full width | v1.1.19 | [`c833af3`](https://github.com/jerrin-v/x-job/commit/c833af3eac4637c800889089cb4ddea47265a353) |
-| Sun 29 Nov 2026, 10:41:00 PM UAE<br><sub>Sun 29 Nov 2026, 6:41:00 PM UTC</sub> | Phone bottom sheets use the main screens' 14px side padding and 40px space under the last item | v1.1.17 | [`1c13e8b`](https://github.com/jerrin-v/x-job/commit/1c13e8ba00d9785703863f796f91ad70d8e4c8fb) |
 <!-- latest-updates:end -->
 
 Restore point: **v1.0.44** is kept as it was on the branch `restore-v1.0.44`.
