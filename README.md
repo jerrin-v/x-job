@@ -11,9 +11,9 @@ The last 3 updates pushed here, newest first.
 <!-- latest-updates:start -->
 | Updated | Change | Version | Commit |
 | --- | --- | --- | --- |
+| Sat 05 Dec 2026, 8:29:05 PM UAE<br><sub>Sat 05 Dec 2026, 4:29:05 PM UTC</sub> | board search status and Stop, two finder cards, AI Boards and No AI Boards, website shows only No AI, outline buttons, imports skip existing, Search Core task backup | v1.1.70 | [`9f39c0c`](https://github.com/jerrin-v/x-job/commit/9f39c0c049f8f34ba5a52235493843ce4dd01918) |
 | Sat 05 Dec 2026, 7:54:29 PM UAE<br><sub>Sat 05 Dec 2026, 3:54:29 PM UTC</sub> | No AI boards finder and Excel, No AI import, Transfer import overwrites exactly | v1.1.64 | [`082875e`](https://github.com/jerrin-v/x-job/commit/082875e6a64cae7012506b0b2d217a075141d689) |
 | Sat 05 Dec 2026, 7:43:01 PM UAE<br><sub>Sat 05 Dec 2026, 3:43:01 PM UTC</sub> | No AI tab in Job boards, employer boards kept on transfer, import time stamp | v1.1.62 | [`01d9278`](https://github.com/jerrin-v/x-job/commit/01d92780403b6875c7a9fd0f33b3ab76ad19d624) |
-| Sat 05 Dec 2026, 7:11:13 PM UAE<br><sub>Sat 05 Dec 2026, 3:11:13 PM UTC</sub> | Transfer & Sync copies everything both ways, pop-up and Archive updates | v1.1.57 | [`85dcb38`](https://github.com/jerrin-v/x-job/commit/85dcb38873b6c5f3030873bb0f3b26e441b0b53c) |
 <!-- latest-updates:end -->
 
 Restore point: **v1.0.44** is kept as it was on the branch `restore-v1.0.44`.
