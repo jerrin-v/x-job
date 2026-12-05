@@ -11,9 +11,9 @@ The last 3 updates pushed here, newest first.
 <!-- latest-updates:start -->
 | Updated | Change | Version | Commit |
 | --- | --- | --- | --- |
+| Sat 05 Dec 2026, 1:55:18 PM UAE<br><sub>Sat 05 Dec 2026, 9:55:18 AM UTC</sub> | Logo in a white pill like X-Sim RV | v1.1.27 | [`03ce984`](https://github.com/jerrin-v/x-job/commit/03ce984bdc7dbe1eda414917514edad2d2a6302d) |
 | Sat 05 Dec 2026, 1:43:01 PM UAE<br><sub>Sat 05 Dec 2026, 9:43:01 AM UTC</sub> | Logo X in a yellow circle | v1.1.25 | [`0e07cfd`](https://github.com/jerrin-v/x-job/commit/0e07cfd57b393cde7f02eebbd2530268eed3f801) |
 | Sat 05 Dec 2026, 1:04:51 PM UAE<br><sub>Sat 05 Dec 2026, 9:04:51 AM UTC</sub> | Time window, Search Core on Sync, results sent to the website | v1.1.23 | [`d8600b3`](https://github.com/jerrin-v/x-job/commit/d8600b35816be85ff983d17c10969244e10a354d) |
-| Wed 02 Dec 2026, 12:47:37 PM UAE<br><sub>Wed 02 Dec 2026, 8:47:37 AM UTC</sub> | Phone sign-in as a bottom sheet, version beside the logo | v1.1.21 | [`6127ea8`](https://github.com/jerrin-v/x-job/commit/6127ea8ab73670028566df36dc6c65c249aacc4d) |
 <!-- latest-updates:end -->
 
 Restore point: **v1.0.44** is kept as it was on the branch `restore-v1.0.44`.
