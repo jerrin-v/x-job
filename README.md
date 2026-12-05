@@ -11,9 +11,9 @@ The last 3 updates pushed here, newest first.
 <!-- latest-updates:start -->
 | Updated | Change | Version | Commit |
 | --- | --- | --- | --- |
+| Sat 05 Dec 2026, 5:34:00 PM UAE<br><sub>Sat 05 Dec 2026, 1:34:00 PM UTC</sub> | Sync the claude.ai page from the website | v1.1.41 | [`7e77213`](https://github.com/jerrin-v/x-job/commit/7e772135bb1d8928b51c83f580bb6a50571acf2b) |
 | Sat 05 Dec 2026, 5:10:01 PM UAE<br><sub>Sat 05 Dec 2026, 1:10:01 PM UTC</sub> | Job boards split into Added by me and Imported from Excel | v1.1.40 | [`0e50b2e`](https://github.com/jerrin-v/x-job/commit/0e50b2e12ab004f332c7ae0126b81104e8bb5bf5) |
 | Sat 05 Dec 2026, 4:58:29 PM UAE<br><sub>Sat 05 Dec 2026, 12:58:29 PM UTC</sub> | Downloads work on the claude.ai page | v1.1.39 | [`2d73351`](https://github.com/jerrin-v/x-job/commit/2d733512f1a619ada9d23df05fe0822d5ea53b71) |
-| Sat 05 Dec 2026, 4:47:35 PM UAE<br><sub>Sat 05 Dec 2026, 12:47:35 PM UTC</sub> | Generate and download the job boards list | v1.1.38 | [`31f56dd`](https://github.com/jerrin-v/x-job/commit/31f56dd16ea015adc7e5d51a27388c8c32eb0478) |
 <!-- latest-updates:end -->
 
 Restore point: **v1.0.44** is kept as it was on the branch `restore-v1.0.44`.
