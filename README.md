@@ -11,9 +11,9 @@ The last 3 updates pushed here, newest first.
 <!-- latest-updates:start -->
 | Updated | Change | Version | Commit |
 | --- | --- | --- | --- |
+| Sun 06 Dec 2026, 1:10:20 AM UAE<br><sub>Sat 05 Dec 2026, 9:10:20 PM UTC</sub> | Check tax rules on the Salary calculator | v1.1.95 | [`cc789cd`](https://github.com/jerrin-v/x-job/commit/cc789cdeb537706ef4216289b392b463effc7d74) |
 | Sun 06 Dec 2026, 12:32:05 AM UAE<br><sub>Sat 05 Dec 2026, 8:32:05 PM UTC</sub> | deep code and design audit fixes | v1.1.93 | [`0202b5d`](https://github.com/jerrin-v/x-job/commit/0202b5d0d1c7f1ece5919dc0da99abc762ca6118) |
 | Sat 05 Dec 2026, 11:58:45 PM UAE<br><sub>Sat 05 Dec 2026, 7:58:45 PM UTC</sub> | transfers keep the AI board list and one-place settings, delete hidden AI boards | v1.1.92 | [`04eed1f`](https://github.com/jerrin-v/x-job/commit/04eed1f07727de1983b1b378433d286b5b598a81) |
-| Sat 05 Dec 2026, 11:17:54 PM UAE<br><sub>Sat 05 Dec 2026, 7:17:54 PM UTC</sub> | compact edit row, phone fixes, code cleanup and dynamic texts | v1.1.89 | [`46625d8`](https://github.com/jerrin-v/x-job/commit/46625d87dc2e4b186375692b9883005c04630b17) |
 <!-- latest-updates:end -->
 
 Restore point: **v1.0.44** is kept as it was on the branch `restore-v1.0.44`.
