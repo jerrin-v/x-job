@@ -11,9 +11,9 @@ The last 3 updates pushed here, newest first.
 <!-- latest-updates:start -->
 | Updated | Change | Version | Commit |
 | --- | --- | --- | --- |
+| Sat 05 Dec 2026, 4:26:58 PM UAE<br><sub>Sat 05 Dec 2026, 12:26:58 PM UTC</sub> | No jump when ticking, countries copied from the website | v1.1.37 | [`f535e6f`](https://github.com/jerrin-v/x-job/commit/f535e6ffb0c1a67ee41f18a8be18f15b26aabc16) |
 | Sat 05 Dec 2026, 4:14:17 PM UAE<br><sub>Sat 05 Dec 2026, 12:14:17 PM UTC</sub> | Job boards table, Find job boards, priority places first | v1.1.35 | [`724b793`](https://github.com/jerrin-v/x-job/commit/724b793b970e39c46457acb4d675921c52c8247e) |
 | Sat 05 Dec 2026, 2:24:57 PM UAE<br><sub>Sat 05 Dec 2026, 10:24:57 AM UTC</sub> | Country list with ticks and always-shown cities | v1.1.30 | [`b8dadd3`](https://github.com/jerrin-v/x-job/commit/b8dadd31f01fe9a2b786201aa9b6f958b3b5e73d) |
-| Sat 05 Dec 2026, 1:55:18 PM UAE<br><sub>Sat 05 Dec 2026, 9:55:18 AM UTC</sub> | Logo in a white pill like X-Sim RV | v1.1.27 | [`03ce984`](https://github.com/jerrin-v/x-job/commit/03ce984bdc7dbe1eda414917514edad2d2a6302d) |
 <!-- latest-updates:end -->
 
 Restore point: **v1.0.44** is kept as it was on the branch `restore-v1.0.44`.
