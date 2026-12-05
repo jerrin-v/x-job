@@ -11,9 +11,9 @@ The last 3 updates pushed here, newest first.
 <!-- latest-updates:start -->
 | Updated | Change | Version | Commit |
 | --- | --- | --- | --- |
+| Sat 05 Dec 2026, 4:47:35 PM UAE<br><sub>Sat 05 Dec 2026, 12:47:35 PM UTC</sub> | Generate and download the job boards list | v1.1.38 | [`31f56dd`](https://github.com/jerrin-v/x-job/commit/31f56dd16ea015adc7e5d51a27388c8c32eb0478) |
 | Sat 05 Dec 2026, 4:26:58 PM UAE<br><sub>Sat 05 Dec 2026, 12:26:58 PM UTC</sub> | No jump when ticking, countries copied from the website | v1.1.37 | [`f535e6f`](https://github.com/jerrin-v/x-job/commit/f535e6ffb0c1a67ee41f18a8be18f15b26aabc16) |
 | Sat 05 Dec 2026, 4:14:17 PM UAE<br><sub>Sat 05 Dec 2026, 12:14:17 PM UTC</sub> | Job boards table, Find job boards, priority places first | v1.1.35 | [`724b793`](https://github.com/jerrin-v/x-job/commit/724b793b970e39c46457acb4d675921c52c8247e) |
-| Sat 05 Dec 2026, 2:24:57 PM UAE<br><sub>Sat 05 Dec 2026, 10:24:57 AM UTC</sub> | Country list with ticks and always-shown cities | v1.1.30 | [`b8dadd3`](https://github.com/jerrin-v/x-job/commit/b8dadd31f01fe9a2b786201aa9b6f958b3b5e73d) |
 <!-- latest-updates:end -->
 
 Restore point: **v1.0.44** is kept as it was on the branch `restore-v1.0.44`.
