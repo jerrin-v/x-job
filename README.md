@@ -11,9 +11,9 @@ The last 3 updates pushed here, newest first.
 <!-- latest-updates:start -->
 | Updated | Change | Version | Commit |
 | --- | --- | --- | --- |
+| Sat 05 Dec 2026, 1:43:01 PM UAE<br><sub>Sat 05 Dec 2026, 9:43:01 AM UTC</sub> | Logo X in a yellow circle | v1.1.25 | [`0e07cfd`](https://github.com/jerrin-v/x-job/commit/0e07cfd57b393cde7f02eebbd2530268eed3f801) |
 | Sat 05 Dec 2026, 1:04:51 PM UAE<br><sub>Sat 05 Dec 2026, 9:04:51 AM UTC</sub> | Time window, Search Core on Sync, results sent to the website | v1.1.23 | [`d8600b3`](https://github.com/jerrin-v/x-job/commit/d8600b35816be85ff983d17c10969244e10a354d) |
 | Wed 02 Dec 2026, 12:47:37 PM UAE<br><sub>Wed 02 Dec 2026, 8:47:37 AM UTC</sub> | Phone sign-in as a bottom sheet, version beside the logo | v1.1.21 | [`6127ea8`](https://github.com/jerrin-v/x-job/commit/6127ea8ab73670028566df36dc6c65c249aacc4d) |
-| Sun 29 Nov 2026, 11:17:37 PM UAE<br><sub>Sun 29 Nov 2026, 7:17:37 PM UTC</sub> | Detailed notes moved into the sealed backup, public notes kept short | v1.1.20 | [`d87c7fe`](https://github.com/jerrin-v/x-job/commit/d87c7fe95a5fa92d82bf2ecf8bba220eb9dc74be) |
 <!-- latest-updates:end -->
 
 Restore point: **v1.0.44** is kept as it was on the branch `restore-v1.0.44`.
