@@ -11,9 +11,9 @@ The last 3 updates pushed here, newest first.
 <!-- latest-updates:start -->
 | Updated | Change | Version | Commit |
 | --- | --- | --- | --- |
+| Sat 05 Dec 2026, 11:58:45 PM UAE<br><sub>Sat 05 Dec 2026, 7:58:45 PM UTC</sub> | transfers keep the AI board list and one-place settings, delete hidden AI boards | v1.1.92 | [`04eed1f`](https://github.com/jerrin-v/x-job/commit/04eed1f07727de1983b1b378433d286b5b598a81) |
 | Sat 05 Dec 2026, 11:17:54 PM UAE<br><sub>Sat 05 Dec 2026, 7:17:54 PM UTC</sub> | compact edit row, phone fixes, code cleanup and dynamic texts | v1.1.89 | [`46625d8`](https://github.com/jerrin-v/x-job/commit/46625d87dc2e4b186375692b9883005c04630b17) |
 | Sat 05 Dec 2026, 10:21:00 PM UAE<br><sub>Sat 05 Dec 2026, 6:21:00 PM UTC</sub> | separate AI and No AI board searches, simple status inside its card, stacked finder cards, red stop/close/cancel buttons, 12-hour times, job boards and countries scroll windows, website job list cleanup | v1.1.86 | [`fbcb58a`](https://github.com/jerrin-v/x-job/commit/fbcb58a3e21db1cb3fbf5c0d6de6475f9c9322d6) |
-| Sat 05 Dec 2026, 8:29:05 PM UAE<br><sub>Sat 05 Dec 2026, 4:29:05 PM UTC</sub> | board search status and Stop, two finder cards, AI Boards and No AI Boards, website shows only No AI, outline buttons, imports skip existing, Search Core task backup | v1.1.70 | [`9f39c0c`](https://github.com/jerrin-v/x-job/commit/9f39c0c049f8f34ba5a52235493843ce4dd01918) |
 <!-- latest-updates:end -->
 
 Restore point: **v1.0.44** is kept as it was on the branch `restore-v1.0.44`.
