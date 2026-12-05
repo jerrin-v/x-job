@@ -11,9 +11,9 @@ The last 3 updates pushed here, newest first.
 <!-- latest-updates:start -->
 | Updated | Change | Version | Commit |
 | --- | --- | --- | --- |
+| Sun 06 Dec 2026, 1:23:50 AM UAE<br><sub>Sat 05 Dec 2026, 9:23:50 PM UTC</sub> | number fields save again | v1.1.98 | [`7cd668b`](https://github.com/jerrin-v/x-job/commit/7cd668b18c9c38b0e958ad048a3926a712fa9e40) |
 | Sun 06 Dec 2026, 1:17:14 AM UAE<br><sub>Sat 05 Dec 2026, 9:17:14 PM UTC</sub> | Limits on claude.ai, app-drawn form controls | v1.1.97 | [`fbd13c2`](https://github.com/jerrin-v/x-job/commit/fbd13c230c8aeab10a6f4b04b4155e26f6ec9fa4) |
 | Sun 06 Dec 2026, 1:10:20 AM UAE<br><sub>Sat 05 Dec 2026, 9:10:20 PM UTC</sub> | Check tax rules on the Salary calculator | v1.1.95 | [`cc789cd`](https://github.com/jerrin-v/x-job/commit/cc789cdeb537706ef4216289b392b463effc7d74) |
-| Sun 06 Dec 2026, 12:32:05 AM UAE<br><sub>Sat 05 Dec 2026, 8:32:05 PM UTC</sub> | deep code and design audit fixes | v1.1.93 | [`0202b5d`](https://github.com/jerrin-v/x-job/commit/0202b5d0d1c7f1ece5919dc0da99abc762ca6118) |
 <!-- latest-updates:end -->
 
 Restore point: **v1.0.44** is kept as it was on the branch `restore-v1.0.44`.
