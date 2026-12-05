@@ -11,9 +11,9 @@ The last 3 updates pushed here, newest first.
 <!-- latest-updates:start -->
 | Updated | Change | Version | Commit |
 | --- | --- | --- | --- |
+| Sat 05 Dec 2026, 7:11:13 PM UAE<br><sub>Sat 05 Dec 2026, 3:11:13 PM UTC</sub> | Transfer & Sync copies everything both ways, pop-up and Archive updates | v1.1.57 | [`85dcb38`](https://github.com/jerrin-v/x-job/commit/85dcb38873b6c5f3030873bb0f3b26e441b0b53c) |
 | Sat 05 Dec 2026, 6:25:00 PM UAE<br><sub>Sat 05 Dec 2026, 2:25:00 PM UTC</sub> | Glow on half the job cards, at random | v1.1.46 | [`9c5388f`](https://github.com/jerrin-v/x-job/commit/9c5388fe9b38f0a9d870233a7741d5b8851fec0a) |
 | Sat 05 Dec 2026, 6:16:39 PM UAE<br><sub>Sat 05 Dec 2026, 2:16:39 PM UTC</sub> | Jobs back to the website, Workable, Recruitee and Personio in Sync | v1.1.43 | [`fc0f86e`](https://github.com/jerrin-v/x-job/commit/fc0f86e5668b1832f49517ca4647c8db0e6f9fbd) |
-| Sat 05 Dec 2026, 5:34:00 PM UAE<br><sub>Sat 05 Dec 2026, 1:34:00 PM UTC</sub> | Sync the claude.ai page from the website | v1.1.41 | [`7e77213`](https://github.com/jerrin-v/x-job/commit/7e772135bb1d8928b51c83f580bb6a50571acf2b) |
 <!-- latest-updates:end -->
 
 Restore point: **v1.0.44** is kept as it was on the branch `restore-v1.0.44`.
