@@ -11,9 +11,9 @@ The last 3 updates pushed here, newest first.
 <!-- latest-updates:start -->
 | Updated | Change | Version | Commit |
 | --- | --- | --- | --- |
+| Sat 05 Dec 2026, 6:16:39 PM UAE<br><sub>Sat 05 Dec 2026, 2:16:39 PM UTC</sub> | Jobs back to the website, Workable, Recruitee and Personio in Sync | v1.1.43 | [`fc0f86e`](https://github.com/jerrin-v/x-job/commit/fc0f86e5668b1832f49517ca4647c8db0e6f9fbd) |
 | Sat 05 Dec 2026, 5:34:00 PM UAE<br><sub>Sat 05 Dec 2026, 1:34:00 PM UTC</sub> | Sync the claude.ai page from the website | v1.1.41 | [`7e77213`](https://github.com/jerrin-v/x-job/commit/7e772135bb1d8928b51c83f580bb6a50571acf2b) |
 | Sat 05 Dec 2026, 5:10:01 PM UAE<br><sub>Sat 05 Dec 2026, 1:10:01 PM UTC</sub> | Job boards split into Added by me and Imported from Excel | v1.1.40 | [`0e50b2e`](https://github.com/jerrin-v/x-job/commit/0e50b2e12ab004f332c7ae0126b81104e8bb5bf5) |
-| Sat 05 Dec 2026, 4:58:29 PM UAE<br><sub>Sat 05 Dec 2026, 12:58:29 PM UTC</sub> | Downloads work on the claude.ai page | v1.1.39 | [`2d73351`](https://github.com/jerrin-v/x-job/commit/2d733512f1a619ada9d23df05fe0822d5ea53b71) |
 <!-- latest-updates:end -->
 
 Restore point: **v1.0.44** is kept as it was on the branch `restore-v1.0.44`.
