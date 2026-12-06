@@ -11,9 +11,9 @@ The last 3 updates pushed here, newest first.
 <!-- latest-updates:start -->
 | Updated | Change | Version | Commit |
 | --- | --- | --- | --- |
+| Sun 06 Dec 2026, 1:28:39 PM UAE<br><sub>Sun 06 Dec 2026, 9:28:39 AM UTC</sub> | phone pages instead of bottom sheets, logo tiles | v1.2.21 | [`7a5e658`](https://github.com/jerrin-v/x-job/commit/7a5e65887e2d20f71b3eb20da056800e8757f3c2) |
 | Sun 06 Dec 2026, 12:25:58 PM UAE<br><sub>Sun 06 Dec 2026, 8:25:58 AM UTC</sub> | phone app redesign in brand colours, dark theme removed | v1.2.20 | [`dd580aa`](https://github.com/jerrin-v/x-job/commit/dd580aa87ff42ea38f4414fa056c6c0e980b3acc) |
 | Sun 06 Dec 2026, 2:02:50 AM UAE<br><sub>Sat 05 Dec 2026, 10:02:50 PM UTC</sub> | clear Sync status with steps and Stop, search clear buttons | v1.2.0 | [`6eeecfc`](https://github.com/jerrin-v/x-job/commit/6eeecfcca1b3c50a83c6d965f3da4d4cde6b9403) |
-| Sun 06 Dec 2026, 1:23:50 AM UAE<br><sub>Sat 05 Dec 2026, 9:23:50 PM UTC</sub> | number fields save again | v1.1.98 | [`7cd668b`](https://github.com/jerrin-v/x-job/commit/7cd668b18c9c38b0e958ad048a3926a712fa9e40) |
 <!-- latest-updates:end -->
 
 Restore point: **v1.0.44** is kept as it was on the branch `restore-v1.0.44`.
