@@ -11,9 +11,9 @@ The last 3 updates pushed here, newest first.
 <!-- latest-updates:start -->
 | Updated | Change | Version | Commit |
 | --- | --- | --- | --- |
+| Sun 06 Dec 2026, 8:25:06 PM UAE<br><sub>Sun 06 Dec 2026, 4:25:06 PM UTC</sub> | phone number fields, switch rows and Time list, 40px main buttons, no Saved tag | v1.2.39 | [`3060be2`](https://github.com/jerrin-v/x-job/commit/3060be25aed4dd8d19ab2ba7d1618942615efcfa) |
 | Sun 06 Dec 2026, 6:49:25 PM UAE<br><sub>Sun 06 Dec 2026, 2:49:25 PM UTC</sub> | Settings at the top right, status pill at the end of the tabs row, equal 24px spacing at the top on tablet and desktop | v1.2.38 | [`e6780e8`](https://github.com/jerrin-v/x-job/commit/e6780e8d4aeddec1121648c3bb65f81aa44c679d) |
 | Sun 06 Dec 2026, 6:37:01 PM UAE<br><sub>Sun 06 Dec 2026, 2:37:01 PM UTC</sub> | centred search icon, fully rounded controls and round icon buttons everywhere, phone button alignment and even spacing | v1.2.37 | [`26c46f7`](https://github.com/jerrin-v/x-job/commit/26c46f7b0a7653a9806374fbb8b071a5877545fc) |
-| Sun 06 Dec 2026, 6:09:44 PM UAE<br><sub>Sun 06 Dec 2026, 2:09:44 PM UTC</sub> | solid red close button with a white X | v1.2.34 | [`f6b7acc`](https://github.com/jerrin-v/x-job/commit/f6b7acc7043a9382b1d45b3cadca367e9ee506ea) |
 <!-- latest-updates:end -->
 
 Restore point: **v1.0.44** is kept as it was on the branch `restore-v1.0.44`.
