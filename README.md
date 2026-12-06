@@ -11,9 +11,9 @@ The last 3 updates pushed here, newest first.
 <!-- latest-updates:start -->
 | Updated | Change | Version | Commit |
 | --- | --- | --- | --- |
+| Sun 06 Dec 2026, 5:52:32 PM UAE<br><sub>Sun 06 Dec 2026, 1:52:32 PM UTC</sub> | Dark theme switch in Settings, lower top row with a round sync button, no empty space on phone document cards | v1.2.32 | [`2c4bd9c`](https://github.com/jerrin-v/x-job/commit/2c4bd9cb0168a1b237a5fac6375d69c3f65a5adc) |
 | Sun 06 Dec 2026, 5:32:17 PM UAE<br><sub>Sun 06 Dec 2026, 1:32:17 PM UTC</sub> | nothing sticks on phone pages, long job titles end with an ellipsis | v1.2.31 | [`d093303`](https://github.com/jerrin-v/x-job/commit/d093303cda42fbd8d312b54770cae938c53c029d) |
 | Sun 06 Dec 2026, 5:14:15 PM UAE<br><sub>Sun 06 Dec 2026, 1:14:15 PM UTC</sub> | compact phone tab bar, fully rounded controls, table header and scroll bar fixes, shorter clearer text, side-by-side buttons and 24px spacing on phone pages | v1.2.30 | [`c7ca5f5`](https://github.com/jerrin-v/x-job/commit/c7ca5f52a33bb37bb2fef07386a48c240de28709) |
-| Sun 06 Dec 2026, 4:28:30 PM UAE<br><sub>Sun 06 Dec 2026, 12:28:30 PM UTC</sub> | phone spacing (24px above and below the top row), no footer on phones, Settings row type, no focus box on tap | v1.2.25 | [`7ebdb0b`](https://github.com/jerrin-v/x-job/commit/7ebdb0bd44693638c459b4fb45af36ab2dbd07bb) |
 <!-- latest-updates:end -->
 
 Restore point: **v1.0.44** is kept as it was on the branch `restore-v1.0.44`.
