@@ -11,9 +11,9 @@ The last 3 updates pushed here, newest first.
 <!-- latest-updates:start -->
 | Updated | Change | Version | Commit |
 | --- | --- | --- | --- |
+| Sun 06 Dec 2026, 4:28:30 PM UAE<br><sub>Sun 06 Dec 2026, 12:28:30 PM UTC</sub> | phone spacing (24px above and below the top row), no footer on phones, Settings row type, no focus box on tap | v1.2.25 | [`7ebdb0b`](https://github.com/jerrin-v/x-job/commit/7ebdb0bd44693638c459b4fb45af36ab2dbd07bb) |
 | Sun 06 Dec 2026, 4:18:28 PM UAE<br><sub>Sun 06 Dec 2026, 12:18:28 PM UTC</sub> | phones back to the web and tablet design with the bottom nav, Settings pages and full pages (no sheets); dark theme in Settings; phone pages no longer close on taps or drags | v1.2.23 | [`d0618e5`](https://github.com/jerrin-v/x-job/commit/d0618e5c11ddcf6ef6919430f9db11bd1f48d22b) |
 | Sun 06 Dec 2026, 1:28:39 PM UAE<br><sub>Sun 06 Dec 2026, 9:28:39 AM UTC</sub> | phone pages instead of bottom sheets, logo tiles | v1.2.21 | [`7a5e658`](https://github.com/jerrin-v/x-job/commit/7a5e65887e2d20f71b3eb20da056800e8757f3c2) |
-| Sun 06 Dec 2026, 12:25:58 PM UAE<br><sub>Sun 06 Dec 2026, 8:25:58 AM UTC</sub> | phone app redesign in brand colours, dark theme removed | v1.2.20 | [`dd580aa`](https://github.com/jerrin-v/x-job/commit/dd580aa87ff42ea38f4414fa056c6c0e980b3acc) |
 <!-- latest-updates:end -->
 
 Restore point: **v1.0.44** is kept as it was on the branch `restore-v1.0.44`.
