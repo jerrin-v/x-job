@@ -13,8 +13,8 @@ age -d -i /path/to/private-key.txt backup/x-jobs.tar.gz.age | tar -xz -C x-jobs
 
 `x-jobs/index.html` is the page exactly as published on claude.ai. Never commit the opened files back into this repo.
 
-To go back to an earlier version, check out its restore branch (for example `git checkout restore-v1.0.44`) and open the backup
-from there in the same way.
+Earlier versions (back to the v1.0.44 restore point) are in the owner's offline backup of this repo's old history: open
+the backup file from the version you want in the same way.
 
 ## 2. Publish it as a website again
 
@@ -28,7 +28,7 @@ this repo: it stays in the owner's own database, and the website's sign-in page 
 ## 3. Rebuild the live app
 
 Publish `index.html` as a new claude.ai artifact with the `db` and `assets` capabilities (`db` rules: read and write
-for the owner only). The job list lives in that artifact's database, filled by the hourly "X-Jobs search" task.
+for the owner only). The job list lives in that artifact's database, filled by the X-Jobs search task when Sync now is pressed.
 
 ## 4. Change it and seal it again
 

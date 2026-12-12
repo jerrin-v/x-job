@@ -11,12 +11,12 @@ The last 3 updates pushed here, newest first.
 <!-- latest-updates:start -->
 | Updated | Change | Version | Commit |
 | --- | --- | --- | --- |
-| Sat 12 Dec 2026, 11:47:58 AM UAE<br><sub>Sat 12 Dec 2026, 7:47:58 AM UTC</sub> | Latest updates table: the three newest versions, earlier pushes kept from before the fresh start | v1.2.54 | [`807d79b`](https://github.com/jerrin-v/x-job/commit/807d79b9acacc3c4a887d20f26da4dd28fec3472) |
 | Sat 12 Dec 2026, 11:30:01 AM UAE<br><sub>Sat 12 Dec 2026, 7:30:01 AM UTC</sub> | start fresh in a new repository (older history kept in the backup) | v1.2.54 | [`61625d8`](https://github.com/jerrin-v/x-job/commit/61625d836216690a5f39660151966641a604856c) |
+| Fri 11 Dec 2026, 11:26:55 AM UAE<br><sub>Fri 11 Dec 2026, 7:26:55 AM UTC</sub> | one red button per pop-up, tailored PDFs in the original resume design, uploaded CV and cover letter drive tailoring | v1.2.54 | `5cb6580` (old repo) |
 | Fri 11 Dec 2026, 10:40:19 AM UAE<br><sub>Fri 11 Dec 2026, 6:40:19 AM UTC</sub> | tailored CVs use the latest resume from the Resume chat | v1.2.51 | `93e605a` (old repo) |
 <!-- latest-updates:end -->
 
-Restore point: **v1.0.44** is kept as it was on the branch `restore-v1.0.44`.
+Restore point: **v1.0.44** and every earlier version are kept in the owner's offline backup of the old history.
 
 ## Open it
 

@@ -4,7 +4,8 @@
 Run by the Update log workflow after every push to main; it can also be run by hand. The table lists
 the newest 3 updates on main: when each was made (UAE time and UTC), what changed (the first line of
 the commit, without its "v1.0.1: " prefix), the app version at that commit (from backup/BUILD.txt) and the
-commit. The commits that only save this table, and the hourly job-list refreshes ("data: ..."), are left out:
+commit. The commits that only save this table, README or tool fixes (no new backup/x-jobs.tar.gz.age) and the
+hourly job-list refreshes ("data: ..."), are left out:
 the table lists only the versions Jerrin pushed himself. Running it twice changes nothing.
 
     python3 tools/update-log.py            the history up to HEAD
@@ -51,6 +52,8 @@ rows = []
 for line in git('log', '--first-parent', '-n', '60', '--format=%H%x09%cI%x09%s', ref).splitlines():
     sha, when, subject = line.split('\t', 2)
     if subject.startswith(LOG_SUBJECT) or subject.startswith(DATA_SUBJECT) or subject.startswith("notes:"): continue
+    # 12 Dec 2026: only pushes that carry a new sealed app are versions; README or tool fixes are left out
+    if 'backup/x-jobs.tar.gz.age' not in git('diff-tree', '--root', '--no-commit-id', '--name-only', '-r', sha).split('\n'): continue
     when = datetime.datetime.fromisoformat(when)
     change = re.sub(r'^v\d+(?:\.\d+)+: *', '', subject).replace('|', '\\|')
     rows.append(f'| {fmt(when.astimezone(UAE))} UAE<br><sub>{fmt(when.astimezone(datetime.timezone.utc))} UTC</sub> '
