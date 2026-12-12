@@ -11,9 +11,7 @@ The last 3 updates pushed here, newest first.
 <!-- latest-updates:start -->
 | Updated | Change | Version | Commit |
 | --- | --- | --- | --- |
-| Fri 11 Dec 2026, 11:26:55 AM UAE<br><sub>Fri 11 Dec 2026, 7:26:55 AM UTC</sub> | one red button per pop-up, tailored PDFs in the original resume design, uploaded CV and cover letter drive tailoring | v1.2.54 | [`5cb6580`](https://github.com/jerrin-v/x-job/commit/5cb6580f500d30813d50d9c1658295d88edff79a) |
-| Fri 11 Dec 2026, 10:40:19 AM UAE<br><sub>Fri 11 Dec 2026, 6:40:19 AM UTC</sub> | tailored CVs use the latest resume from the Resume chat | v1.2.51 | [`93e605a`](https://github.com/jerrin-v/x-job/commit/93e605a931fa176d8b427055a132a79d3bdacf7e) |
-| Wed 09 Dec 2026, 10:50:44 AM UAE<br><sub>Wed 09 Dec 2026, 6:50:44 AM UTC</sub> | smaller Sync step icons | v1.2.50 | [`991bd9f`](https://github.com/jerrin-v/x-job/commit/991bd9f442a802d71fe6587091ce9576f970b231) |
+| Sat 12 Dec 2026, 11:30:01 AM UAE<br><sub>Sat 12 Dec 2026, 7:30:01 AM UTC</sub> | start fresh in a new repository (older history kept in the backup) | v1.2.54 | [`61625d8`](https://github.com/jerrin-v/x-job/commit/61625d836216690a5f39660151966641a604856c) |
 <!-- latest-updates:end -->
 
 Restore point: **v1.0.44** is kept as it was on the branch `restore-v1.0.44`.
