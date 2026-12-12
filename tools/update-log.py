@@ -56,6 +56,9 @@ for line in git('log', '--first-parent', '-n', '60', '--format=%H%x09%cI%x09%s',
     rows.append(f'| {fmt(when.astimezone(UAE))} UAE<br><sub>{fmt(when.astimezone(datetime.timezone.utc))} UTC</sub> '
                 f'| {change} | {version_at(sha)} | [`{sha[:7]}`](https://github.com/{REPO}/commit/{sha}) |')
     if len(rows) == KEEP: break
+EARLIER = os.path.join(root, 'tools', 'earlier-updates.md')
+if len(rows) < KEEP and os.path.exists(EARLIER):
+    rows += [l.strip() for l in open(EARLIER, encoding='utf-8') if l.startswith('| ')][:KEEP - len(rows)]
 head = ['| Updated | Change | Version | Commit |', '| --- | --- | --- | --- |']
 
 text = open(readme, encoding='utf-8').read()
