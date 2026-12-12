@@ -11,9 +11,9 @@ The last 3 updates pushed here, newest first.
 <!-- latest-updates:start -->
 | Updated | Change | Version | Commit |
 | --- | --- | --- | --- |
+| Sat 12 Dec 2026, 4:07:09 PM UAE<br><sub>Sat 12 Dec 2026, 12:07:09 PM UTC</sub> | exact-mirror automatic sync (filters and sort, mirror check with self-repair, Sync website now) | v1.2.58 | [`85c4b1e`](https://github.com/jerrin-v/x-job/commit/85c4b1e7f6984e1ddb9ef0c4aeffee555746ac99) |
 | Sat 12 Dec 2026, 3:06:22 PM UAE<br><sub>Sat 12 Dec 2026, 11:06:22 AM UTC</sub> | automatic changes-only sync with the website after every Search Core run; every board in the sync file (1.2.56) | v1.2.57 | [`9927c09`](https://github.com/jerrin-v/x-job/commit/9927c09b7aea63c295bfff177863111ce6b96671) |
 | Sat 12 Dec 2026, 1:36:26 PM UAE<br><sub>Sat 12 Dec 2026, 9:36:26 AM UTC</sub> | every job board is read on every Sync, new boards first | v1.2.55 | [`2846954`](https://github.com/jerrin-v/x-job/commit/28469548f2e6bedd35f8f6aa1d8e9879792b7b12) |
-| Sat 12 Dec 2026, 11:30:01 AM UAE<br><sub>Sat 12 Dec 2026, 7:30:01 AM UTC</sub> | start fresh in a new repository (older history kept in the backup) | v1.2.54 | [`61625d8`](https://github.com/jerrin-v/x-job/commit/61625d836216690a5f39660151966641a604856c) |
 <!-- latest-updates:end -->
 
 Restore point: **v1.0.44** and every earlier version are kept in the owner's offline backup of the old history.
