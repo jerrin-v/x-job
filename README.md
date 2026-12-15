@@ -16,7 +16,9 @@ The last 3 updates pushed here, newest first.
 | Sat 12 Dec 2026, 1:36:26 PM UAE<br><sub>Sat 12 Dec 2026, 9:36:26 AM UTC</sub> | every job board is read on every Sync, new boards first | v1.2.55 | [`2846954`](https://github.com/jerrin-v/x-job/commit/28469548f2e6bedd35f8f6aa1d8e9879792b7b12) |
 <!-- latest-updates:end -->
 
-Restore point: **v1.0.44** and every earlier version are kept in the owner's offline backup of the old history.
+Restore points:
+- **v1.2.58** (commit [`85c4b1e`](https://github.com/jerrin-v/x-job/commit/85c4b1e7f6984e1ddb9ef0c4aeffee555746ac99)), the last version before the website and claude.ai shared one database. To go back to it, see [RESTORE.md](RESTORE.md#go-back-to-v1258).
+- **v1.0.44** and every earlier version are kept in the owner's offline backup of the old history.
 
 ## Open it
 

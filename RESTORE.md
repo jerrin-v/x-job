@@ -28,7 +28,9 @@ this repo: it stays in the owner's own database, and the website's sign-in page 
 ## 3. Rebuild the live app
 
 Publish `index.html` as a new claude.ai artifact with the `db` and `assets` capabilities (`db` rules: read and write
-for the owner only). The job list lives in that artifact's database, filled by the X-Jobs search task when Sync now is pressed.
+for the owner only). Since v1.2.59 the job list lives in the owner's own database, shared with the website; the page
+reaches it through the owner's database connector in Claude (`mcp` capability), and keeps only Search Core's progress
+in the artifact's database.
 
 ## 4. Change it and seal it again
 
@@ -39,6 +41,26 @@ sh tools/pack.sh /path/to/x-jobs
 ```
 
 Sealing needs only the public key in `keys/backup-recipient.txt`.
+
+## Go back to v1.2.58
+
+v1.2.58 is the last version before the website and the claude.ai page shared one database (v1.2.59, 15 Dec 2026).
+If the newer version doesn't work, put v1.2.58 back:
+
+1. **Website.** Take the sealed app from that commit and push it; the Publish site workflow puts it live:
+
+   ```sh
+   git checkout 85c4b1e -- backup/
+   git commit -m "Back to v1.2.58"
+   git push
+   ```
+
+2. **claude.ai page.** Open that backup (step 1 above) and publish its `index.html` over the X-Jobs artifact, or ask
+   Claude to bring back the v1.2.58 version of the artifact.
+3. **Search Core.** v1.2.58 starts the task named "Search Core (Old)", which still works as before. The new
+   "Search Core" can then be paused.
+4. **Data.** A copy of all the data from just before the change is kept in the owner's database. Ask Claude to put it
+   back if anything was lost, then do one Export on claude.ai and Import on the website.
 
 ## Lost the key?
 
