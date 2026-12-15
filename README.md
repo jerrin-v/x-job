@@ -11,9 +11,9 @@ The last 3 updates pushed here, newest first.
 <!-- latest-updates:start -->
 | Updated | Change | Version | Commit |
 | --- | --- | --- | --- |
+| Tue 15 Dec 2026, 12:46:20 PM UAE<br><sub>Tue 15 Dec 2026, 8:46:20 AM UTC</sub> | table sorting and visa grouping, applied time stamps, X CashFlow button widths, two-button role footers | v1.2.71 | [`892356b`](https://github.com/jerrin-v/x-job/commit/892356b915041632e5f58b9d53c97001f1439ead) |
 | Tue 15 Dec 2026, 11:28:00 AM UAE<br><sub>Tue 15 Dec 2026, 7:28:00 AM UTC</sub> | table view, loading screen, clearer Sync messages, Search Core saves through the claude.ai page | v1.2.68 | [`5d88c2b`](https://github.com/jerrin-v/x-job/commit/5d88c2b07057a6a8dcf552c7c2d49ba48f4e4db6) |
 | Tue 15 Dec 2026, 10:02:13 AM UAE<br><sub>Tue 15 Dec 2026, 6:02:13 AM UTC</sub> | claude.ai and the website share one database, live both ways (1.2.59); Sync & Backup spacing and carry-over fix | v1.2.60 | [`0b7b394`](https://github.com/jerrin-v/x-job/commit/0b7b394529fdfcdb694be82f49e5740a32f5dffd) |
-| Sat 12 Dec 2026, 4:07:09 PM UAE<br><sub>Sat 12 Dec 2026, 12:07:09 PM UTC</sub> | exact-mirror automatic sync (filters and sort, mirror check with self-repair, Sync website now) | v1.2.58 | [`85c4b1e`](https://github.com/jerrin-v/x-job/commit/85c4b1e7f6984e1ddb9ef0c4aeffee555746ac99) |
 <!-- latest-updates:end -->
 
 Restore points:
