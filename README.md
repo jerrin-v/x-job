@@ -11,9 +11,9 @@ The last 3 updates pushed here, newest first.
 <!-- latest-updates:start -->
 | Updated | Change | Version | Commit |
 | --- | --- | --- | --- |
+| Tue 15 Dec 2026, 1:23:39 PM UAE<br><sub>Tue 15 Dec 2026, 9:23:39 AM UTC</sub> | website saves in batches so a Sync is fully saved, small-screen layout fixes, two-button Sync window | v1.2.73 | [`3b6c181`](https://github.com/jerrin-v/x-job/commit/3b6c1815d66745e8f9e6bec6173793379d7d9aac) |
 | Tue 15 Dec 2026, 12:46:20 PM UAE<br><sub>Tue 15 Dec 2026, 8:46:20 AM UTC</sub> | table sorting and visa grouping, applied time stamps, X CashFlow button widths, two-button role footers | v1.2.71 | [`892356b`](https://github.com/jerrin-v/x-job/commit/892356b915041632e5f58b9d53c97001f1439ead) |
 | Tue 15 Dec 2026, 11:28:00 AM UAE<br><sub>Tue 15 Dec 2026, 7:28:00 AM UTC</sub> | table view, loading screen, clearer Sync messages, Search Core saves through the claude.ai page | v1.2.68 | [`5d88c2b`](https://github.com/jerrin-v/x-job/commit/5d88c2b07057a6a8dcf552c7c2d49ba48f4e4db6) |
-| Tue 15 Dec 2026, 10:02:13 AM UAE<br><sub>Tue 15 Dec 2026, 6:02:13 AM UTC</sub> | claude.ai and the website share one database, live both ways (1.2.59); Sync & Backup spacing and carry-over fix | v1.2.60 | [`0b7b394`](https://github.com/jerrin-v/x-job/commit/0b7b394529fdfcdb694be82f49e5740a32f5dffd) |
 <!-- latest-updates:end -->
 
 Restore points:
