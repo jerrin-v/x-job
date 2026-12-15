@@ -11,9 +11,9 @@ The last 3 updates pushed here, newest first.
 <!-- latest-updates:start -->
 | Updated | Change | Version | Commit |
 | --- | --- | --- | --- |
+| Tue 15 Dec 2026, 2:17:01 PM UAE<br><sub>Tue 15 Dec 2026, 10:17:01 AM UTC</sub> | one board count everywhere (duplicates shown once), aligned footer buttons, Sync again, dropdowns open beside their field | v1.2.76 | [`daf18c5`](https://github.com/jerrin-v/x-job/commit/daf18c52c9e8ad1e9d0179223969fb0349c83393) |
 | Tue 15 Dec 2026, 1:23:39 PM UAE<br><sub>Tue 15 Dec 2026, 9:23:39 AM UTC</sub> | website saves in batches so a Sync is fully saved, small-screen layout fixes, two-button Sync window | v1.2.73 | [`3b6c181`](https://github.com/jerrin-v/x-job/commit/3b6c1815d66745e8f9e6bec6173793379d7d9aac) |
 | Tue 15 Dec 2026, 12:46:20 PM UAE<br><sub>Tue 15 Dec 2026, 8:46:20 AM UTC</sub> | table sorting and visa grouping, applied time stamps, X CashFlow button widths, two-button role footers | v1.2.71 | [`892356b`](https://github.com/jerrin-v/x-job/commit/892356b915041632e5f58b9d53c97001f1439ead) |
-| Tue 15 Dec 2026, 11:28:00 AM UAE<br><sub>Tue 15 Dec 2026, 7:28:00 AM UTC</sub> | table view, loading screen, clearer Sync messages, Search Core saves through the claude.ai page | v1.2.68 | [`5d88c2b`](https://github.com/jerrin-v/x-job/commit/5d88c2b07057a6a8dcf552c7c2d49ba48f4e4db6) |
 <!-- latest-updates:end -->
 
 Restore points:
