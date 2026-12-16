@@ -11,9 +11,9 @@ The last 3 updates pushed here, newest first.
 <!-- latest-updates:start -->
 | Updated | Change | Version | Commit |
 | --- | --- | --- | --- |
+| Wed 16 Dec 2026, 4:41:58 PM UAE<br><sub>Wed 16 Dec 2026, 12:41:58 PM UTC</sub> | Settings as a popup like X CashFlow (Appearance with theme, UI size, tooltips; expand to 80%), X CashFlow type and controls, shorter messages, Backup and Sync redesign, document dot menu, board edit popup, tidy board toolbar, Select and Delete all on the right | v1.3.22 | [`c9f6098`](https://github.com/jerrin-v/x-job/commit/c9f6098345ded29d7d6adc39ffd9ec45bb921b68) |
 | Wed 16 Dec 2026, 2:54:13 PM UAE<br><sub>Wed 16 Dec 2026, 10:54:13 AM UTC</sub> | Leads page rebuilt like the other lists (tabs, cards, table sorting, three-tab lead window with copy icons, email editing and filter, Lead Finder window), Backup & Restore with .xjb files and a 21-day reminder, delete on every list and Leads, remembered Cards/Table view, sortable table columns, phone bar Home / Jobs / Leads / Salary / Settings, phone and tablet layout fixes, steady popup heights | v1.3.8 | [`79846e3`](https://github.com/jerrin-v/x-job/commit/79846e324a25a449aa92875fe2bbd3158c57a507) |
 | Wed 16 Dec 2026, 9:56:59 AM UAE<br><sub>Wed 16 Dec 2026, 5:56:59 AM UTC</sub> | even vertical spacing on the Leads page | v1.2.90 | [`717bc5a`](https://github.com/jerrin-v/x-job/commit/717bc5a80c6316cd982cf413b8986f70feda71cf) |
-| Wed 16 Dec 2026, 9:47:57 AM UAE<br><sub>Wed 16 Dec 2026, 5:47:57 AM UTC</sub> | full audit: phone Home cards bug, type scale, table width, accessibility, faster start | v1.2.89 | [`3514ad4`](https://github.com/jerrin-v/x-job/commit/3514ad4346df628084c94ce20aa4389b4b667347) |
 <!-- latest-updates:end -->
 
 Restore points:
