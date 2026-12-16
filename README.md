@@ -11,9 +11,9 @@ The last 3 updates pushed here, newest first.
 <!-- latest-updates:start -->
 | Updated | Change | Version | Commit |
 | --- | --- | --- | --- |
+| Wed 16 Dec 2026, 9:10:49 AM UAE<br><sub>Wed 16 Dec 2026, 5:10:49 AM UTC</sub> | saved copy of the updated Search Core instructions (contacts rule, Turbo drafts) | v1.2.88 | [`56cb116`](https://github.com/jerrin-v/x-job/commit/56cb1167b863a953ed771653d36f935e479cab75) |
 | Wed 16 Dec 2026, 8:47:33 AM UAE<br><sub>Wed 16 Dec 2026, 4:47:33 AM UTC</sub> | contacts and email preview, Leads and Lead Finder, Default and Turbo modes, phone table and sliding Home cards | v1.2.88 | [`e0339f8`](https://github.com/jerrin-v/x-job/commit/e0339f8d2f8f3d5a10232e05027100cb12df2cf0) |
 | Tue 15 Dec 2026, 5:17:36 PM UAE<br><sub>Tue 15 Dec 2026, 1:17:36 PM UTC</sub> | Sync request follows the new run order (re-check list links first) | v1.2.81 | [`5d8c9ad`](https://github.com/jerrin-v/x-job/commit/5d8c9adcb067d592fa32e6fd339d2c4bbf2e5c9d) |
-| Tue 15 Dec 2026, 5:03:20 PM UAE<br><sub>Tue 15 Dec 2026, 1:03:20 PM UTC</sub> | Search Core started without a message, Stop sync reaches Search Core, Hide is now Archive, shorter CV box, plain saved icon | v1.2.80 | [`2b4375d`](https://github.com/jerrin-v/x-job/commit/2b4375deffdb77c129838feaa4fed45cb2f93b20) |
 <!-- latest-updates:end -->
 
 Restore points:
