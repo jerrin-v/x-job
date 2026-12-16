@@ -11,9 +11,9 @@ The last 3 updates pushed here, newest first.
 <!-- latest-updates:start -->
 | Updated | Change | Version | Commit |
 | --- | --- | --- | --- |
+| Wed 16 Dec 2026, 8:47:33 AM UAE<br><sub>Wed 16 Dec 2026, 4:47:33 AM UTC</sub> | contacts and email preview, Leads and Lead Finder, Default and Turbo modes, phone table and sliding Home cards | v1.2.88 | [`e0339f8`](https://github.com/jerrin-v/x-job/commit/e0339f8d2f8f3d5a10232e05027100cb12df2cf0) |
 | Tue 15 Dec 2026, 5:17:36 PM UAE<br><sub>Tue 15 Dec 2026, 1:17:36 PM UTC</sub> | Sync request follows the new run order (re-check list links first) | v1.2.81 | [`5d8c9ad`](https://github.com/jerrin-v/x-job/commit/5d8c9adcb067d592fa32e6fd339d2c4bbf2e5c9d) |
 | Tue 15 Dec 2026, 5:03:20 PM UAE<br><sub>Tue 15 Dec 2026, 1:03:20 PM UTC</sub> | Search Core started without a message, Stop sync reaches Search Core, Hide is now Archive, shorter CV box, plain saved icon | v1.2.80 | [`2b4375d`](https://github.com/jerrin-v/x-job/commit/2b4375deffdb77c129838feaa4fed45cb2f93b20) |
-| Tue 15 Dec 2026, 2:17:01 PM UAE<br><sub>Tue 15 Dec 2026, 10:17:01 AM UTC</sub> | one board count everywhere (duplicates shown once), aligned footer buttons, Sync again, dropdowns open beside their field | v1.2.76 | [`daf18c5`](https://github.com/jerrin-v/x-job/commit/daf18c52c9e8ad1e9d0179223969fb0349c83393) |
 <!-- latest-updates:end -->
 
 Restore points:
