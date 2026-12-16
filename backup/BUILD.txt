@@ -1,1 +1,1 @@
-app: X-Jobs v1.2.88 · packed 2026-12-16T05:10:25Z
+app: X-Jobs v1.2.89 · packed 2026-12-16T05:40:59Z
