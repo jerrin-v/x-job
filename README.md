@@ -11,9 +11,9 @@ The last 3 updates pushed here, newest first.
 <!-- latest-updates:start -->
 | Updated | Change | Version | Commit |
 | --- | --- | --- | --- |
+| Thu 17 Dec 2026, 7:11:29 PM UAE<br><sub>Thu 17 Dec 2026, 3:11:29 PM UTC</sub> | sign-in and loading bottom sheet (at least half the screen, full width, dark theme), Settings text boxes 200px, Find job boards cards | v1.3.41 | [`3b86fef`](https://github.com/jerrin-v/x-job/commit/3b86feff8b7bc32340ca7e0fd4b6896a010b4c7c) |
 | Thu 17 Dec 2026, 4:40:49 PM UAE<br><sub>Thu 17 Dec 2026, 12:40:49 PM UTC</sub> | Sync window counts on top, AI and No AI boards as separate steps, no note after a finished sync | v1.3.35 | [`dd84d07`](https://github.com/jerrin-v/x-job/commit/dd84d07f17255ea49be250c7688c6b358b6f5f60) |
 | Thu 17 Dec 2026, 11:37:26 AM UAE<br><sub>Thu 17 Dec 2026, 7:37:26 AM UTC</sub> | Loading screen is the sign-in page, edit bar centred and round | v1.3.34 | [`4b5f43c`](https://github.com/jerrin-v/x-job/commit/4b5f43c39d7052c3239d65df55f02e7f9c801ace) |
-| Thu 17 Dec 2026, 10:27:07 AM UAE<br><sub>Thu 17 Dec 2026, 6:27:07 AM UTC</sub> | Edit mode for deleting (Archive, Apply, Delete with Undo), no jump entering Edit, new loading screen with steps, mouse drag for sideways rows, Select and Delete on the right on phones, Leads table fixes | v1.3.29 | [`f37ea44`](https://github.com/jerrin-v/x-job/commit/f37ea44b2b007096150ed6542fba6f5ca819f84d) |
 <!-- latest-updates:end -->
 
 Restore points:
