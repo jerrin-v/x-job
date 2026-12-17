@@ -11,9 +11,9 @@ The last 3 updates pushed here, newest first.
 <!-- latest-updates:start -->
 | Updated | Change | Version | Commit |
 | --- | --- | --- | --- |
+| Thu 17 Dec 2026, 4:40:49 PM UAE<br><sub>Thu 17 Dec 2026, 12:40:49 PM UTC</sub> | Sync window counts on top, AI and No AI boards as separate steps, no note after a finished sync | v1.3.35 | [`dd84d07`](https://github.com/jerrin-v/x-job/commit/dd84d07f17255ea49be250c7688c6b358b6f5f60) |
 | Thu 17 Dec 2026, 11:37:26 AM UAE<br><sub>Thu 17 Dec 2026, 7:37:26 AM UTC</sub> | Loading screen is the sign-in page, edit bar centred and round | v1.3.34 | [`4b5f43c`](https://github.com/jerrin-v/x-job/commit/4b5f43c39d7052c3239d65df55f02e7f9c801ace) |
 | Thu 17 Dec 2026, 10:27:07 AM UAE<br><sub>Thu 17 Dec 2026, 6:27:07 AM UTC</sub> | Edit mode for deleting (Archive, Apply, Delete with Undo), no jump entering Edit, new loading screen with steps, mouse drag for sideways rows, Select and Delete on the right on phones, Leads table fixes | v1.3.29 | [`f37ea44`](https://github.com/jerrin-v/x-job/commit/f37ea44b2b007096150ed6542fba6f5ca819f84d) |
-| Wed 16 Dec 2026, 4:41:58 PM UAE<br><sub>Wed 16 Dec 2026, 12:41:58 PM UTC</sub> | Settings as a popup like X CashFlow (Appearance with theme, UI size, tooltips; expand to 80%), X CashFlow type and controls, shorter messages, Backup and Sync redesign, document dot menu, board edit popup, tidy board toolbar, Select and Delete all on the right | v1.3.22 | [`c9f6098`](https://github.com/jerrin-v/x-job/commit/c9f6098345ded29d7d6adc39ffd9ec45bb921b68) |
 <!-- latest-updates:end -->
 
 Restore points:
