@@ -11,9 +11,9 @@ The last 3 updates pushed here, newest first.
 <!-- latest-updates:start -->
 | Updated | Change | Version | Commit |
 | --- | --- | --- | --- |
+| Thu 17 Dec 2026, 11:37:26 AM UAE<br><sub>Thu 17 Dec 2026, 7:37:26 AM UTC</sub> | Loading screen is the sign-in page, edit bar centred and round | v1.3.34 | [`4b5f43c`](https://github.com/jerrin-v/x-job/commit/4b5f43c39d7052c3239d65df55f02e7f9c801ace) |
 | Thu 17 Dec 2026, 10:27:07 AM UAE<br><sub>Thu 17 Dec 2026, 6:27:07 AM UTC</sub> | Edit mode for deleting (Archive, Apply, Delete with Undo), no jump entering Edit, new loading screen with steps, mouse drag for sideways rows, Select and Delete on the right on phones, Leads table fixes | v1.3.29 | [`f37ea44`](https://github.com/jerrin-v/x-job/commit/f37ea44b2b007096150ed6542fba6f5ca819f84d) |
 | Wed 16 Dec 2026, 4:41:58 PM UAE<br><sub>Wed 16 Dec 2026, 12:41:58 PM UTC</sub> | Settings as a popup like X CashFlow (Appearance with theme, UI size, tooltips; expand to 80%), X CashFlow type and controls, shorter messages, Backup and Sync redesign, document dot menu, board edit popup, tidy board toolbar, Select and Delete all on the right | v1.3.22 | [`c9f6098`](https://github.com/jerrin-v/x-job/commit/c9f6098345ded29d7d6adc39ffd9ec45bb921b68) |
-| Wed 16 Dec 2026, 2:54:13 PM UAE<br><sub>Wed 16 Dec 2026, 10:54:13 AM UTC</sub> | Leads page rebuilt like the other lists (tabs, cards, table sorting, three-tab lead window with copy icons, email editing and filter, Lead Finder window), Backup & Restore with .xjb files and a 21-day reminder, delete on every list and Leads, remembered Cards/Table view, sortable table columns, phone bar Home / Jobs / Leads / Salary / Settings, phone and tablet layout fixes, steady popup heights | v1.3.8 | [`79846e3`](https://github.com/jerrin-v/x-job/commit/79846e324a25a449aa92875fe2bbd3158c57a507) |
 <!-- latest-updates:end -->
 
 Restore points:
