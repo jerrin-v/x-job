@@ -11,9 +11,9 @@ The last 3 updates pushed here, newest first.
 <!-- latest-updates:start -->
 | Updated | Change | Version | Commit |
 | --- | --- | --- | --- |
+| Fri 18 Dec 2026, 3:27:56 PM UAE<br><sub>Fri 18 Dec 2026, 11:27:56 AM UTC</sub> | Settings window at most 1280px wide | v1.3.47 | [`0107ce1`](https://github.com/jerrin-v/x-job/commit/0107ce1edeebd2fc5e1065546c7de73c1cde5dfa) |
 | Fri 18 Dec 2026, 3:09:56 PM UAE<br><sub>Fri 18 Dec 2026, 11:09:56 AM UTC</sub> | short status texts (3 lines at most), Search Core asked for short notes | v1.3.46 | [`60d2f2b`](https://github.com/jerrin-v/x-job/commit/60d2f2b8502c4246cd850ee437fb33c695d5fe14) |
 | Fri 18 Dec 2026, 3:01:51 PM UAE<br><sub>Fri 18 Dec 2026, 11:01:51 AM UTC</sub> | Settings always the big window, country counts beside names, finder cards fit narrow screens, tighter Lead Finder | v1.3.45 | [`26ec1d5`](https://github.com/jerrin-v/x-job/commit/26ec1d5bd1a5bac07661fdfcf423473eee8f718d) |
-| Thu 17 Dec 2026, 8:07:53 PM UAE<br><sub>Thu 17 Dec 2026, 4:07:53 PM UTC</sub> | the website always opens on Home after sign-in | v1.3.43 | [`85fd827`](https://github.com/jerrin-v/x-job/commit/85fd827af754951b0f0cda9d1e5934b9653dbf0a) |
 <!-- latest-updates:end -->
 
 Restore points:
