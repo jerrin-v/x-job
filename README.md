@@ -11,9 +11,9 @@ The last 3 updates pushed here, newest first.
 <!-- latest-updates:start -->
 | Updated | Change | Version | Commit |
 | --- | --- | --- | --- |
+| Fri 18 Dec 2026, 9:58:24 PM UAE<br><sub>Fri 18 Dec 2026, 5:58:24 PM UTC</sub> | smaller greeting on the loading screen | v1.3.57 | [`5295c2e`](https://github.com/jerrin-v/x-job/commit/5295c2e7668ca53657b18dd6800a66aae0adbcfa) |
 | Fri 18 Dec 2026, 4:29:06 PM UAE<br><sub>Fri 18 Dec 2026, 12:29:06 PM UTC</sub> | card lines wrap instead of clipping | v1.3.54 | [`65ad6ef`](https://github.com/jerrin-v/x-job/commit/65ad6efe94b75f4d705ee2e053fba12b941a1252) |
 | Fri 18 Dec 2026, 4:21:58 PM UAE<br><sub>Fri 18 Dec 2026, 12:21:58 PM UTC</sub> | Added on, Saved on and Archived on time stamps | v1.3.53 | [`91ddd71`](https://github.com/jerrin-v/x-job/commit/91ddd712e8accbff1a3a15878aff172ea9b452e8) |
-| Fri 18 Dec 2026, 4:11:57 PM UAE<br><sub>Fri 18 Dec 2026, 12:11:57 PM UTC</sub> | Search Core and Leads settings, live instructions export, number fields and short texts | v1.3.51 | [`2a05959`](https://github.com/jerrin-v/x-job/commit/2a0595969cece2680b97c9927986535ee0422377) |
 <!-- latest-updates:end -->
 
 Restore points:
