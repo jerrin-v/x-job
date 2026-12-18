@@ -11,9 +11,9 @@ The last 3 updates pushed here, newest first.
 <!-- latest-updates:start -->
 | Updated | Change | Version | Commit |
 | --- | --- | --- | --- |
+| Fri 18 Dec 2026, 4:21:58 PM UAE<br><sub>Fri 18 Dec 2026, 12:21:58 PM UTC</sub> | Added on, Saved on and Archived on time stamps | v1.3.53 | [`91ddd71`](https://github.com/jerrin-v/x-job/commit/91ddd712e8accbff1a3a15878aff172ea9b452e8) |
 | Fri 18 Dec 2026, 4:11:57 PM UAE<br><sub>Fri 18 Dec 2026, 12:11:57 PM UTC</sub> | Search Core and Leads settings, live instructions export, number fields and short texts | v1.3.51 | [`2a05959`](https://github.com/jerrin-v/x-job/commit/2a0595969cece2680b97c9927986535ee0422377) |
 | Fri 18 Dec 2026, 3:27:56 PM UAE<br><sub>Fri 18 Dec 2026, 11:27:56 AM UTC</sub> | Settings window at most 1280px wide | v1.3.47 | [`0107ce1`](https://github.com/jerrin-v/x-job/commit/0107ce1edeebd2fc5e1065546c7de73c1cde5dfa) |
-| Fri 18 Dec 2026, 3:09:56 PM UAE<br><sub>Fri 18 Dec 2026, 11:09:56 AM UTC</sub> | short status texts (3 lines at most), Search Core asked for short notes | v1.3.46 | [`60d2f2b`](https://github.com/jerrin-v/x-job/commit/60d2f2b8502c4246cd850ee437fb33c695d5fe14) |
 <!-- latest-updates:end -->
 
 Restore points:
