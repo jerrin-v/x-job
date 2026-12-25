@@ -47,9 +47,11 @@ Sealing needs only the public key in `keys/backup-recipient.txt`.
 v1.2.58 is the last version before the website and the claude.ai page shared one database (v1.2.59, 15 Dec 2026).
 If the newer version doesn't work, put v1.2.58 back:
 
-1. **Website.** Take the sealed app from that commit and push it; the Publish site workflow puts it live:
+1. **Website.** That commit is no longer in this repo: it is in the owner's offline full-history backup of 26 Dec 2026
+   (`x-job-full-history.bundle`). Take the sealed app from it and push it; the Publish site workflow puts it live:
 
    ```sh
+   git fetch /path/to/x-job-full-history.bundle main
    git checkout 85c4b1e -- backup/
    git commit -m "Back to v1.2.58"
    git push

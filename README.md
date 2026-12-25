@@ -11,13 +11,13 @@ The last 3 updates pushed here, newest first.
 <!-- latest-updates:start -->
 | Updated | Change | Version | Commit |
 | --- | --- | --- | --- |
-| Sat 26 Dec 2026, 12:14:57 AM UAE<br><sub>Fri 25 Dec 2026, 8:14:57 PM UTC</sub> | Applied and Trash names, Excel download on every page, delete window, search hints | v1.3.69 | [`68184c7`](https://github.com/jerrin-v/x-job/commit/68184c7d1ab579b10de797c245432b11cdec441e) |
-| Fri 25 Dec 2026, 8:30:30 AM UAE<br><sub>Fri 25 Dec 2026, 4:30:30 AM UTC</sub> | new look on phone, tablet and web, new phone settings, profile picture | v1.3.66 | [`40d7c90`](https://github.com/jerrin-v/x-job/commit/40d7c90f04c32eb97017fc6309bf26f1cb2d3e18) |
-| Wed 23 Dec 2026, 4:25:55 PM UAE<br><sub>Wed 23 Dec 2026, 12:25:55 PM UTC</sub> | search clear icon centred; Leads search gets a clear icon | v1.3.62 | [`02e3fc0`](https://github.com/jerrin-v/x-job/commit/02e3fc098bb665f2545229e6f443bd9fe7741aa2) |
+| Sat 26 Dec 2026, 12:21:51 AM UAE<br><sub>Fri 25 Dec 2026, 8:21:51 PM UTC</sub> | Trash tab on the right, jobs wording everywhere, new Trash and delete icons | v1.3.70 | [`c04737b`](https://github.com/jerrin-v/x-job/commit/c04737b9cd846fbfb4b05818cd6d1c3a27a37237) |
+| Sat 26 Dec 2026, 12:14:57 AM UAE<br><sub>Fri 25 Dec 2026, 8:14:57 PM UTC</sub> | Applied and Trash names, Excel download on every page, delete window, search hints | v1.3.69 | [`8a7d939`](https://github.com/jerrin-v/x-job/commit/8a7d93906f2cd8d0f5aff9482b352aff12f7758e) |
+| Fri 25 Dec 2026, 8:30:30 AM UAE<br><sub>Fri 25 Dec 2026, 4:30:30 AM UTC</sub> | new look on phone, tablet and web, new phone settings, profile picture | v1.3.66 | [`754497f`](https://github.com/jerrin-v/x-job/commit/754497f7a5f497d7729c42bae9719c159f2c9e17) |
 <!-- latest-updates:end -->
 
 Restore points:
-- **v1.2.58** (commit [`85c4b1e`](https://github.com/jerrin-v/x-job/commit/85c4b1e7f6984e1ddb9ef0c4aeffee555746ac99)), the last version before the website and claude.ai shared one database. To go back to it, see [RESTORE.md](RESTORE.md#go-back-to-v1258).
+- **v1.2.58** (commit `85c4b1e`, in the owner's offline full-history backup of 26 Dec 2026), the last version before the website and claude.ai shared one database. To go back to it, see [RESTORE.md](RESTORE.md#go-back-to-v1258).
 - **v1.0.44** and every earlier version are kept in the owner's offline backup of the old history.
 
 ## Open it
