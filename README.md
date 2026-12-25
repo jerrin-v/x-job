@@ -11,9 +11,9 @@ The last 3 updates pushed here, newest first.
 <!-- latest-updates:start -->
 | Updated | Change | Version | Commit |
 | --- | --- | --- | --- |
+| Fri 25 Dec 2026, 8:30:30 AM UAE<br><sub>Fri 25 Dec 2026, 4:30:30 AM UTC</sub> | new look on phone, tablet and web, new phone settings, profile picture | v1.3.66 | [`40d7c90`](https://github.com/jerrin-v/x-job/commit/40d7c90f04c32eb97017fc6309bf26f1cb2d3e18) |
 | Wed 23 Dec 2026, 4:25:55 PM UAE<br><sub>Wed 23 Dec 2026, 12:25:55 PM UTC</sub> | search clear icon centred; Leads search gets a clear icon | v1.3.62 | [`02e3fc0`](https://github.com/jerrin-v/x-job/commit/02e3fc098bb665f2545229e6f443bd9fe7741aa2) |
 | Mon 21 Dec 2026, 9:33:07 AM UAE<br><sub>Mon 21 Dec 2026, 5:33:07 AM UTC</sub> | Search Core results always reach the job list (small saves, retries, results kept until saved) | v1.3.61 | [`6166684`](https://github.com/jerrin-v/x-job/commit/61666847883a52f72e16f80595d3e93fde4159cd) |
-| Sun 20 Dec 2026, 2:38:49 AM UAE<br><sub>Sat 19 Dec 2026, 10:38:49 PM UTC</sub> | Settings spacing, headings and UI size tiles as X CashFlow and X Vault; phone dropdown padding | v1.3.60 | [`41c1e25`](https://github.com/jerrin-v/x-job/commit/41c1e25f88d3bc8b9af227fcbc6445d9965faa17) |
 <!-- latest-updates:end -->
 
 Restore points:
