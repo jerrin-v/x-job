@@ -11,9 +11,9 @@ The last 3 updates pushed here, newest first.
 <!-- latest-updates:start -->
 | Updated | Change | Version | Commit |
 | --- | --- | --- | --- |
+| Mon 28 Dec 2026, 12:26:25 PM UAE<br><sub>Mon 28 Dec 2026, 8:26:25 AM UTC</sub> | portfolio colours in both themes, padding and overflow fixes on every size | v1.3.75 | [`e428b97`](https://github.com/jerrin-v/x-job/commit/e428b97fc293b2e31d1200912494470874976316) |
 | Mon 28 Dec 2026, 9:33:31 AM UAE<br><sub>Mon 28 Dec 2026, 5:33:31 AM UTC</sub> | same height and text size for buttons, fields and tab switches | v1.3.73 | `0b2fb24` |
 | Sun 27 Dec 2026, 6:54:36 PM UAE<br><sub>Sun 27 Dec 2026, 2:54:36 PM UTC</sub> | design matched to X Vault on every page and size | v1.3.72 | `1c00f35` |
-| Sat 26 Dec 2026, 12:21:51 AM UAE<br><sub>Fri 25 Dec 2026, 8:21:51 PM UTC</sub> | Trash tab on the right, jobs wording everywhere, new Trash and delete icons | v1.3.70 | `c04737b` |
 <!-- latest-updates:end -->
 
 Restore points:
