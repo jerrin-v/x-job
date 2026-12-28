@@ -11,9 +11,9 @@ The last 3 updates pushed here, newest first.
 <!-- latest-updates:start -->
 | Updated | Change | Version | Commit |
 | --- | --- | --- | --- |
+| Mon 28 Dec 2026, 2:42:08 PM UAE<br><sub>Mon 28 Dec 2026, 10:42:08 AM UTC</sub> | loading screen icons | v1.3.79 | [`10a9bdc`](https://github.com/jerrin-v/x-job/commit/10a9bdc4a2de28a264eb9182631dd65448e3575c) |
 | Mon 28 Dec 2026, 12:54:57 PM UAE<br><sub>Mon 28 Dec 2026, 8:54:57 AM UTC</sub> | export selected items, table scroll fixes | v1.3.78 | [`4f92a05`](https://github.com/jerrin-v/x-job/commit/4f92a05a65a0b556fb013e1ff9174ee061959529) |
 | Mon 28 Dec 2026, 12:26:25 PM UAE<br><sub>Mon 28 Dec 2026, 8:26:25 AM UTC</sub> | portfolio colours in both themes, padding and overflow fixes on every size | v1.3.75 | [`e428b97`](https://github.com/jerrin-v/x-job/commit/e428b97fc293b2e31d1200912494470874976316) |
-| Mon 28 Dec 2026, 9:33:31 AM UAE<br><sub>Mon 28 Dec 2026, 5:33:31 AM UTC</sub> | same height and text size for buttons, fields and tab switches | v1.3.73 | `0b2fb24` |
 <!-- latest-updates:end -->
 
 Restore points:
