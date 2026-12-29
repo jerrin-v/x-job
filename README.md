@@ -11,9 +11,9 @@ The last 3 updates pushed here, newest first.
 <!-- latest-updates:start -->
 | Updated | Change | Version | Commit |
 | --- | --- | --- | --- |
+| Tue 29 Dec 2026, 5:41:36 PM UAE<br><sub>Tue 29 Dec 2026, 1:41:36 PM UTC</sub> | same filters and functions on every list | v1.3.87 | [`b1eff6a`](https://github.com/jerrin-v/x-job/commit/b1eff6a9140d7ef0b77ce9f8ed6a63753de236c1) |
 | Tue 29 Dec 2026, 4:30:25 PM UAE<br><sub>Tue 29 Dec 2026, 12:30:25 PM UTC</sub> | scroll bars stay inside rounded corners | v1.3.85 | [`946e5c5`](https://github.com/jerrin-v/x-job/commit/946e5c5dd4af37b9978a5c5d62d2dcf306289ade) |
 | Tue 29 Dec 2026, 10:29:57 AM UAE<br><sub>Tue 29 Dec 2026, 6:29:57 AM UTC</sub> | Added on filter, smaller filter buttons, Safe Mode and Deep Mode in Sync | v1.3.84 | [`0f0b84c`](https://github.com/jerrin-v/x-job/commit/0f0b84c81a8844b45a9cd511f972a84d7354e10b) |
-| Mon 28 Dec 2026, 2:42:08 PM UAE<br><sub>Mon 28 Dec 2026, 10:42:08 AM UTC</sub> | loading screen icons | v1.3.79 | [`10a9bdc`](https://github.com/jerrin-v/x-job/commit/10a9bdc4a2de28a264eb9182631dd65448e3575c) |
 <!-- latest-updates:end -->
 
 Restore points:
