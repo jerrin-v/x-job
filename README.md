@@ -11,9 +11,9 @@ The last 3 updates pushed here, newest first.
 <!-- latest-updates:start -->
 | Updated | Change | Version | Commit |
 | --- | --- | --- | --- |
+| Fri 01 Jan 2027, 6:33:37 PM UAE<br><sub>Fri 01 Jan 2027, 2:33:37 PM UTC</sub> | tables fit the screen, with pages and your own items per page; no empty tick column | v1.3.94 | [`55f39ed`](https://github.com/jerrin-v/x-job/commit/55f39ed7b18323915121a92ebdcfa0a38bd7d452) |
 | Fri 01 Jan 2027, 4:18:00 PM UAE<br><sub>Fri 01 Jan 2027, 12:18:00 PM UTC</sub> | 3 weeks option for job age | v1.3.90 | [`6011ea7`](https://github.com/jerrin-v/x-job/commit/6011ea7d968f8f69082924a9db9df32162aebfc1) |
 | Tue 29 Dec 2026, 8:27:31 PM UAE<br><sub>Tue 29 Dec 2026, 4:27:31 PM UTC</sub> | stricter job title rules | v1.3.89 | [`c075c61`](https://github.com/jerrin-v/x-job/commit/c075c617a77df4a3fdc37c40e986ccfcf5aa909e) |
-| Tue 29 Dec 2026, 6:11:57 PM UAE<br><sub>Tue 29 Dec 2026, 2:11:57 PM UTC</sub> | Sort menu on Leads, clearer export and import | v1.3.88 | [`9e01617`](https://github.com/jerrin-v/x-job/commit/9e01617243ea6d745bbeceb8969b364e3cbf68dd) |
 <!-- latest-updates:end -->
 
 Restore points:
